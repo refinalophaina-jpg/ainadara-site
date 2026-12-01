@@ -5,6 +5,6 @@
   "glyph": "spiral",
   "live": true,
   "order": 2,
-  "blurb": "AUC Precision offers single doses up to 2.5 g, with DoseMeRx-style 2.25 g and 2.5 g recommendations. Dose Tinkerer shows course AUC (last of N doses, drug on board) beside steady state. Not clinically validated.",
-  "version": "Vancomycin TDM v3.20.0"
+  "blurb": "Flags daily doses of 4 g or more, patients outside the models (pregnancy, ECMO, burns, CF, fluid shifts), MIC above 1 and models split across AUC 400 or 600. Next-level timing and de-identified validation case exports; AUC Precision opens first. Not clinically validated.",
+  "version": "Vancomycin TDM v3.22.0"
 }
