@@ -1,0 +1,3 @@
+# Exact pharmacy entry paths only; preserve /pharmacy/alaris/ and all descendants.
+/pharmacy https://pharmacy.ainadara.com 301
+/pharmacy/ https://pharmacy.ainadara.com 301
