@@ -5,6 +5,6 @@
   "glyph": "spiral",
   "live": true,
   "order": 2,
-  "blurb": "Flags daily doses of 4 g or more, patients outside the models (pregnancy, ECMO, burns, CF, fluid shifts), MIC above 1 and models split across AUC 400 or 600. Next-level timing and de-identified validation case exports; AUC Precision opens first. Not clinically validated.",
-  "version": "Vancomycin TDM v3.22.0"
+  "blurb": "Creatinine in µmol/L, weight and height in lb/in; clearance follows serial creatinine readings. Continuous infusion and a starting regimen in AUC Precision before any dose. Simpler forms with optional settings folded, peritoneal dialysis in the Renal replacement selector, and layout fixes. Not clinically validated.",
+  "version": "Vancomycin TDM v4.3.1"
 }
