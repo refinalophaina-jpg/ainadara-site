@@ -5,6 +5,6 @@
   "glyph": "spiral",
   "live": true,
   "order": 2,
-  "blurb": "Creatinine in µmol/L, weight and height in lb/in; clearance follows serial creatinine readings. Continuous infusion and a starting regimen in AUC Precision before any dose. Simpler forms with optional settings folded, peritoneal dialysis in the Renal replacement selector, and layout fixes. Not clinically validated.",
-  "version": "Vancomycin TDM v4.3.1"
+  "blurb": "Fit vs measured leads with a plain fit check: measured vs predicted level, difference and standardised residual. Interpretation and recommended action point to the Next line; Bayesian mechanics sit in a collapsed Advanced PK explanation. No dose, number or default changed. Not clinically validated.",
+  "version": "Vancomycin TDM v4.4.0"
 }
