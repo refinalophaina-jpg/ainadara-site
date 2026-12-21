@@ -5,6 +5,6 @@
   "glyph": "spiral",
   "live": true,
   "order": 2,
-  "blurb": "Fit vs measured leads with a plain fit check: measured vs predicted level, difference and standardised residual. Interpretation and recommended action point to the Next line; Bayesian mechanics sit in a collapsed Advanced PK explanation. No dose, number or default changed. Not clinically validated.",
-  "version": "Vancomycin TDM v4.4.0"
+  "blurb": "Model routing follows the institutional flow chart; a 2 g dose only when nothing smaller works. Baseline creatinine, as one value or a range, is shared by both modules for KDIGO AKI staging, an AKI caution and an early level. Not clinically validated.",
+  "version": "Vancomycin TDM v4.7.0"
 }
