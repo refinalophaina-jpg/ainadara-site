@@ -1,0 +1,9 @@
+{
+  "key": "midnight",
+  "label": "Channel After Midnight",
+  "host": "midnight.ainadara.com",
+  "glyph": "screen",
+  "live": false,
+  "order": 9,
+  "blurb": "A small-hours station on Cable — local weather, local adverts, and public notices that don't quite add up."
+}

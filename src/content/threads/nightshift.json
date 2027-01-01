@@ -1,0 +1,9 @@
+{
+  "key": "nightshift",
+  "label": "Night Shift FM",
+  "host": "nightshift.ainadara.com",
+  "glyph": "mast",
+  "live": false,
+  "order": 7,
+  "blurb": "Pirate radio from a travelling carnival in its last week. The host plays records between the notices. Listen to the notices."
+}

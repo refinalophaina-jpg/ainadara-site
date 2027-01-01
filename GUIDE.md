@@ -51,7 +51,7 @@ All copy + the hub cards live in **`src/data/site.ts`**:
 - `SITE` — name, eyebrow line, OG image, Plausible domain, contact email.
 - `SUBDOMAINS` — the cards. Each: `{ key, label, host, glyph, live, blurb }`.
   - `live: false` → greyed "Soon" card (not a link). `live: true` → real link to `https://<host>`.
-  - `glyph` → one of `spiral · book · rays · nodes · waves · chart · hearth` (see `src/components/Glyph.astro`).
+  - `glyph` → one of `spiral · book · rays · nodes · waves · chart · tones · hearth · mast · road · screen` (see `src/components/Glyph.astro`).
 
 ### Deploy
 Just push to `main`. GitHub Actions (`/.github/workflows/deploy.yml`) builds and deploys to

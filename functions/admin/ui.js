@@ -344,6 +344,24 @@ export function renderEditor() {
     hearth: '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
       '<path d="M 16 30 L 32 16 L 48 30 L 48 48 L 16 48 Z" stroke="#2d3428" stroke-width="1.6" />' +
       '<path d="M 28 48 L 28 36 L 36 36 L 36 48" stroke="#cc785c" stroke-width="1.4" /></g>',
+    mast: '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M 23 52 L 32 24 L 41 52" stroke="#2d3428" stroke-width="1.6" />' +
+      '<path d="M 27.5 38 L 36.5 38 M 25 46 L 39 46" stroke="#2d3428" stroke-width="1.2" opacity="0.7" />' +
+      '<path d="M 25 29 Q 19 21 25 13 M 39 29 Q 45 21 39 13" stroke="#cc785c" stroke-width="1.8" />' +
+      '<path d="M 18 34 Q 8 21 18 8 M 46 34 Q 56 21 46 8" stroke="#4a3d7a" stroke-width="1.4" opacity="0.75" />' +
+      '<circle cx="32" cy="21" r="2.6" fill="#cc785c" stroke="none" />' +
+      '</g>',
+    road: '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M 10 27 L 15 27 L 15 19 L 21 19 L 21 23 L 26 23 L 26 11 L 32 11 L 32 20 L 38 20 L 38 15 L 44 15 L 44 27 L 54 27" stroke="#4a3d7a" stroke-width="1.5" />' +
+      '<path d="M 29 27 L 13 53 M 35 27 L 51 53" stroke="#2d3428" stroke-width="1.7" />' +
+      '<path d="M 32 31 L 32 34 M 32 38 L 32 43 M 32 47 L 32 53" stroke="#cc785c" stroke-width="2" />' +
+      '</g>',
+    screen: '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M 23 10 L 32 21 L 42 9" stroke="#4a5c28" stroke-width="1.5" />' +
+      '<rect x="11" y="21" width="42" height="29" rx="5" stroke="#2d3428" stroke-width="1.7" />' +
+      '<path d="M 34 27.5 A 8 8 0 1 0 40 40 A 7.2 7.2 0 0 1 34 27.5 Z" stroke="#cc785c" stroke-width="1.7" />' +
+      '<path d="M 21 50 L 19 54 M 43 50 L 45 54" stroke="#2d3428" stroke-width="1.5" />' +
+      '</g>',
   };
 
   function glyphSvg(name) {

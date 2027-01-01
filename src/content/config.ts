@@ -32,7 +32,7 @@ const threads = defineCollection({
     // Fully-qualified hostname.
     host: z.string(),
     // Must match a glyph Glyph.astro actually implements.
-    glyph: z.enum(["spiral", "book", "rays", "nodes", "waves", "chart", "tones", "hearth"]),
+    glyph: z.enum(["spiral", "book", "rays", "nodes", "waves", "chart", "tones", "hearth", "mast", "road", "screen"]),
     live: z.boolean(),
     // So the studio can reorder without renaming files.
     order: z.number(),

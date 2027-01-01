@@ -87,7 +87,7 @@ export function resolveContentPath(rawPath) {
 // hand-kept in sync with the same enum in src/content/config.ts — which is
 // itself a hand-kept copy of what Glyph.astro implements. Update all three
 // together when a glyph is added.
-export const ALLOWED_GLYPHS = ["spiral", "book", "rays", "nodes", "waves", "chart", "tones", "hearth"];
+export const ALLOWED_GLYPHS = ["spiral", "book", "rays", "nodes", "waves", "chart", "tones", "hearth", "mast", "road", "screen"];
 
 const isString = (v) => typeof v === "string";
 const isNonEmptyString = (v) => isString(v) && v.trim().length > 0;
